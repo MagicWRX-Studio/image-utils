@@ -1,0 +1,40 @@
+{
+  "name": "@magicwrx/image-utils",
+  "version": "0.0.6",
+  "description": "Utility functions for image processing, optimization, and CDN integration.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "image",
+    "utils",
+    "resize",
+    "crop",
+    "optimization"
+  ],
+  "author": "AmazinglyStrange",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MagicWRX/shared.git",
+    "directory": "image-utils"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
